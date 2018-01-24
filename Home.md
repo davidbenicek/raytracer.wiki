@@ -2,6 +2,6 @@
 
 Here you will find different scraps of notes from our meetings, coding sessions and other materials:
 
-* [Meeting notes](https://github.com/davidbenicek/raytracer/wiki/1st-Meeting-(17th-Jan-2018))
+* [Meeting notes](https://github.com/davidbenicek/raytracer/wiki/Meeting-Notes)
 * [Designs](https://github.com/davidbenicek/raytracer/wiki/Designs)
 * Others
