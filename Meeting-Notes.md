@@ -2,3 +2,4 @@
 
 * ## [1st Meeting (17th Jan 2018)](https://github.com/davidbenicek/raytracer/wiki/1st-Meeting-(17th-Jan-2018))
 * ## [2nd Meeting (24th Jan 2018)](https://github.com/davidbenicek/raytracer/wiki/2nd-Meeting-(24th-Jan-2018))
+* ## [3rd Meeting (31st Jan 2018)](https://github.com/davidbenicek/raytracer/wiki/3rd-Meeting-(31st-Jan-2018))
