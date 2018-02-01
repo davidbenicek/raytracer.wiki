@@ -14,9 +14,8 @@
 * Running over on some of the tasks from last week - basically, need to put it all together 
 
 ## Plan for next week
-* 1st Report & Presentation
-** Aadamn & Hitesh compile the report with the rest of the team chipping in notes/what we want to bring up
-** Presentation - Aadam intro - Othman backend - David frontend
+* Aadamn & Hitesh compile the report with the rest of the team chipping in notes/what we want to bring up
+* Presentation - Aadam intro - Othman backend - David frontend
 
 * Timothy - Implement Cube intersect function
 * Narg - Write unit tests
