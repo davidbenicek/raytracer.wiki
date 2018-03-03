@@ -14,7 +14,7 @@
 * Having more shapes? Let's wait until we're done with all the critical stuff
 ## For next
 * Make sure the request is correct
-* Add ligts to 2D
+* Add lights to 2D
 * Add lights to 3D
 * Testing - extend to aim for function coverage of critical points in the systems
-    * Othaman will determine what those are
+    * Othman will determine what those are
